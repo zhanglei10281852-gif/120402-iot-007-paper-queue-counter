@@ -7,3 +7,5 @@
 ## 设备报文
 
 paper-feed 的 travel_mm 是本卷传感器累计值，换卷重置。cut 中 edge 表示切刀经过的一侧位置，旧机不记录工单号；beam 的 blocked 和 clear 分别表示出纸口遮挡及恢复。新机 paper-slot 回报卷代、票码和当前位置。票面码与顺位号是不同字段。模拟台架只传输设备观测，不生成顺位。
+
+现场台架可用 `node lab/bench.mjs <端口> fixtures/bench.json` 单独连接。接收端下发含 action 与 request 的 JSON，台架按 bench.json 配置返回有动作关联的原始设备回读。可另写台架文件变更设备、输出片段、不同观测端和延时。台架不判定商业办理或现场许可。

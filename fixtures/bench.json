@@ -1,0 +1,47 @@
+{
+  "device": "thermal-v1",
+  "boot": "printer-11",
+  "hello": [
+    {
+      "kind": "hello",
+      "site_error_ms": 61
+    }
+  ],
+  "actions": {
+    "print-partial": [
+      {
+        "kind": "paper-feed",
+        "roll": "r-4",
+        "travel_mm": 76.7
+      },
+      {
+        "kind": "beam",
+        "roll": "r-4",
+        "sensor": "blocked"
+      },
+      {
+        "kind": "cut",
+        "roll": "r-4",
+        "edge": "upper",
+        "delay_ms": 7
+      },
+      {
+        "kind": "beam",
+        "roll": "r-4",
+        "sensor": "clear"
+      }
+    ],
+    "inspect-roll": [
+      {
+        "kind": "paper-feed",
+        "roll": "r-5",
+        "travel_mm": 0.8
+      },
+      {
+        "kind": "beam",
+        "roll": "r-5",
+        "sensor": "clear"
+      }
+    ]
+  }
+}
