@@ -1,0 +1,16 @@
+{"action":"open","link":"thermal-v1"}
+{"action":"send","link":"thermal-v1","packet":{"kind":"hello","device":"thermal-v1","boot":"b-1","seq":0,"site_error_ms":65}}
+{"action":"open","link":"thermal-v2"}
+{"action":"send","link":"thermal-v2","packet":{"kind":"hello","device":"thermal-v2","boot":"b-1","seq":0,"site_error_ms":65}}
+{"action":"send","link":"thermal-v1","packet":{"device":"thermal-v1","boot":"b-1","seq":1,"tick_ms":1000,"kind":"paper-feed","roll":"r-4","travel_mm":76.7}}
+{"action":"send","link":"thermal-v2","packet":{"device":"thermal-v2","boot":"b-1","seq":1,"tick_ms":1000,"kind":"paper-slot","roll":"r-n1","stage":"aligned"}}
+{"action":"close","link":"thermal-v1","abrupt":true,"delay_ms":15}
+{"action":"open","link":"thermal-v1"}
+{"action":"send","link":"thermal-v1","packet":{"kind":"hello","device":"thermal-v1","boot":"b-1","seq":0,"site_error_ms":110}}
+{"action":"send","link":"thermal-v1","packet":{"device":"thermal-v1","boot":"b-1","seq":2,"tick_ms":1190,"kind":"cut","roll":"r-4","edge":"upper"}}
+{"action":"send","link":"thermal-v2","packet":{"device":"thermal-v2","boot":"b-1","seq":2,"tick_ms":1190,"kind":"paper-slot","roll":"r-n1","stage":"at-outlet","ticket_code":"ticket-k2"}}
+{"action":"send","link":"thermal-v1","packet":{"device":"thermal-v1","boot":"b-1","seq":3,"tick_ms":1380,"kind":"beam","roll":"r-4","sensor":"blocked"}}
+{"action":"send","link":"thermal-v1","packet":{"device":"thermal-v1","boot":"b-1","seq":4,"tick_ms":1570,"kind":"beam","roll":"r-4","sensor":"clear"}}
+{"action":"send","link":"thermal-v1","packet":{"device":"thermal-v1","boot":"b-1","seq":5,"tick_ms":1760,"kind":"paper-feed","roll":"r-5","travel_mm":0.5}}
+{"action":"close","link":"thermal-v1","delay_ms":15}
+{"action":"close","link":"thermal-v2","delay_ms":15}

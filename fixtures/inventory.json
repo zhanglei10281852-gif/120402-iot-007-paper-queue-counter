@@ -1,0 +1,26 @@
+{
+  "printers": {
+    "thermal-v1": {
+      "cut_sensor": true,
+      "has_print_delivery": false,
+      "feed_error_mm": 1.2
+    },
+    "thermal-v2": {
+      "cut_sensor": true,
+      "has_print_delivery": true,
+      "alignment_ms": 15000
+    }
+  },
+  "counters": [
+    {
+      "id": "pharmacy",
+      "label_prefix": "Y",
+      "shared_printer": "thermal-v2"
+    },
+    {
+      "id": "locksmith",
+      "label_prefix": "L",
+      "shared_printer": "thermal-v2"
+    }
+  ]
+}
